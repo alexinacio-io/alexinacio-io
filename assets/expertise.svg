@@ -97,8 +97,7 @@
     </rect>
   </g>
   <rect x="38" y="68" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="48" y="91" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">01</text>
-  <text x="96" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Software Engineering</text>
+  <g transform="translate(49.0 74.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6 2 12l6 6m8-12 6 6-6 6m-3-14-2 16"/></g><text x="96" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Software Engineering</text>
   <text x="40" y="135" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Architecture / APIs / Full Stack</text>
   <rect x="510" y="53" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <g clip-path="url(#glass-clip-1)">
@@ -107,8 +106,7 @@
     </rect>
   </g>
   <rect x="528" y="68" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="538" y="91" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">02</text>
-  <text x="586" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Infrastructure &amp; DevOps</text>
+  <g transform="translate(539.0 74.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v7H3zM3 14h18v7H3zM6 6.5h.1M6 17.5h.1M11 6.5h7M11 17.5h7"/></g><text x="586" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Infrastructure &amp; DevOps</text>
   <text x="530" y="135" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Containers / Virtualization / Servers</text>
   <rect x="20" y="179" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <g clip-path="url(#glass-clip-2)">
@@ -117,8 +115,7 @@
     </rect>
   </g>
   <rect x="38" y="194" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="48" y="217" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">03</text>
-  <text x="96" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Network Engineering</text>
+  <g transform="translate(49.0 200.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v5m-8 9v-4h16v4M12 13v4M9 3h6v5H9zM1 17h6v5H1zM9 17h6v5H9zM17 17h6v5h-6z"/></g><text x="96" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Network Engineering</text>
   <text x="40" y="261" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Connectivity / Routing / VPN</text>
   <rect x="510" y="179" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <g clip-path="url(#glass-clip-3)">
@@ -127,8 +124,7 @@
     </rect>
   </g>
   <rect x="528" y="194" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="538" y="217" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">04</text>
-  <text x="586" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">AI &amp; Automation</text>
+  <g transform="translate(539.0 200.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7zM20 2v4m-2-2h4"/></g><text x="586" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">AI &amp; Automation</text>
   <text x="530" y="261" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Intelligent agents / RAG / Integrations</text>
   <rect x="20" y="305" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <g clip-path="url(#glass-clip-4)">
@@ -137,8 +133,7 @@
     </rect>
   </g>
   <rect x="38" y="320" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="48" y="343" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">05</text>
-  <text x="96" y="345" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Security &amp; Operations</text>
+  <g transform="translate(49.0 326.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4v6c0 5-4 8-9 10-5-2-9-5-9-10V6zM8 12l3 3 5-6"/></g><text x="96" y="345" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Security &amp; Operations</text>
   <text x="40" y="387" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Firewalls / IAM / Monitoring</text>
   <rect x="510" y="305" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <g clip-path="url(#glass-clip-5)">
@@ -147,8 +142,7 @@
     </rect>
   </g>
   <rect x="528" y="320" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="538" y="343" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">06</text>
-  <text x="586" y="345" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Database Systems</text>
+  <g transform="translate(539.0 326.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0M3 6v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0"/></g><text x="586" y="345" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Database Systems</text>
   <text x="530" y="387" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Data modeling / Persistence / SQL</text>
   <rect x="20" y="53" width="470" height="112" rx="18" fill="none" stroke="#ff956d" stroke-width="1.4" opacity="0">
     <animate attributeName="opacity" values="0;.52;0;0" dur="7s" begin="-0.0s" repeatCount="indefinite"/>

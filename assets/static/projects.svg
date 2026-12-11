@@ -38,22 +38,18 @@
   <text x="26" y="35" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="600" letter-spacing="2">05  /  FEATURED ENGINEERING PROJECTS</text>
   <rect x="20" y="53" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <rect x="38" y="68" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="48" y="91" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">01</text>
-  <text x="96" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">GED One</text>
+  <g transform="translate(49.0 74.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h8"/></g><text x="96" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">GED One</text>
   <text x="40" y="135" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Electronic document management</text>
   <rect x="510" y="53" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <rect x="528" y="68" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="538" y="91" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">02</text>
-  <text x="586" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Knowledge AI</text>
+  <g transform="translate(539.0 74.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7zM20 2v4m-2-2h4"/></g><text x="586" y="93" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Knowledge AI</text>
   <text x="530" y="135" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Knowledge retrieval / AI automation</text>
   <rect x="20" y="179" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <rect x="38" y="194" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="48" y="217" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">03</text>
-  <text x="96" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Remote Management</text>
+  <g transform="translate(49.0 200.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20v14H2zM8 22h8m-4-5v5M6 10l3 3 5-5"/></g><text x="96" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Remote Management</text>
   <text x="40" y="261" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Endpoint administration / inventory</text>
   <rect x="510" y="179" width="470" height="112" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
   <rect x="528" y="194" width="43" height="33" rx="9" fill="#ff512b" fill-opacity=".12" stroke="#ff956d" stroke-opacity=".35"/>
-  <text x="538" y="217" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ff956d" font-weight="700">04</text>
-  <text x="586" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Cloud Surveillance</text>
+  <g transform="translate(539.0 200.0) scale(0.8333333333333334)" fill="none" stroke="#ff956d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h14v12H2zM16 10l6-4v12l-6-4z"/></g><text x="586" y="219" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#f4f7fd" font-weight="700">Cloud Surveillance</text>
   <text x="530" y="261" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b4c6dd" font-weight="400">Multi-tenant video architecture</text>
 </svg>

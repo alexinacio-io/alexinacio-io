@@ -5,7 +5,7 @@
     <source media="(prefers-color-scheme: light)" srcset="assets/hero.svg">
     <img src="assets/hero.svg" width="100%" alt="Alex Inacio — Software and Infrastructure Engineering, Netsys founder" />
   </picture>
-  <p><a href="https://netsystecnologia.com.br/">NETSYS WEBSITE ↗</a></p>
+  <p><a href="https://netsystecnologia.com.br/"><img src="assets/website.svg" width="300" alt="Explore Netsys — official website" /></a></p>
 </div>
 
 <picture>
