@@ -1,1 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102746"/><stop offset=".55" stop-color="#080f1c"/><stop offset="1" stop-color="#1a1721"/></linearGradient><radialGradient id="blue"><stop stop-color="#387bd4" stop-opacity=".53"/><stop offset="1" stop-color="#387bd4" stop-opacity="0"/></radialGradient><radialGradient id="orange"><stop stop-color="#ff512b" stop-opacity=".52"/><stop offset="1" stop-color="#ff512b" stop-opacity="0"/></radialGradient><linearGradient id="glass" x2=".9" y2="1"><stop stop-color="#e3edff" stop-opacity=".14"/><stop offset=".48" stop-color="#c5d7f4" stop-opacity=".035"/><stop offset="1" stop-color="#e3edff" stop-opacity=".09"/></linearGradient><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#dbe8ff" stop-opacity=".48"/><stop offset=".55" stop-color="#a7bdd9" stop-opacity=".14"/><stop offset="1" stop-color="#ff956d" stop-opacity=".4"/></linearGradient><linearGradient id="accent"><stop stop-color="#ffb17e"/><stop offset="1" stop-color="#ff512b"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#b4c8e6" stroke-opacity=".065" fill="none"/></pattern></defs><rect width="1000" height="350" rx="25" fill="url(#bg)"/><rect width="1000" height="350" rx="25" fill="url(#grid)"/><ellipse cx="80" cy="157.5" rx="430" ry="315.0" fill="url(#blue)"/><ellipse cx="920" cy="70.0" rx="340" ry="332.5" fill="url(#orange)"/><rect x="20" y="20" width="960" height="310" rx="24" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/><g fill="none" stroke="url(#edge)" stroke-width="2"><ellipse cx="820" cy="177" rx="66" ry="128" transform="rotate(43 820 177)"/><ellipse cx="820" cy="177" rx="92" ry="116" transform="rotate(-38 820 177)"/><ellipse cx="820" cy="177" rx="124" ry="47" transform="rotate(-15 820 177)"/></g><circle cx="820" cy="177" r="54" fill="url(#orange)" stroke="url(#edge)" stroke-width="2"/><circle cx="820" cy="177" r="35" fill="url(#glass)" stroke="url(#edge)"/><circle cx="905" cy="105" r="6" fill="#ff956d"/><rect x="48" y="46" width="196" height="31" rx="15" fill="url(#glass)" stroke="url(#edge)"/><circle cx="65" cy="61" r="4" fill="#ff7945"/><text x="78" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e3d9d5" font-weight="600" letter-spacing="1.8">NETSYS / FOUNDER</text><text x="50" y="116" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#adc1dc" font-weight="500" letter-spacing="3">HELLO, I'M</text><text x="47" y="186" font-family="Arial, Helvetica, sans-serif" font-size="70" fill="#f4f7fd" font-weight="700" letter-spacing="-2">Alex Inacio.</text><text x="50" y="228" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="url(#accent)" font-weight="700" >Software &amp; Infrastructure Engineering</text><text x="50" y="266" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#b4c6dd" font-weight="400" >Building technology beyond boundaries.</text><text x="50" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a4b6cc" font-weight="600" letter-spacing="2">DESIGN  /  BUILD  /  SECURE  /  SCALE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#102746"/>
+      <stop offset=".55" stop-color="#080f1c"/>
+      <stop offset="1" stop-color="#1a1721"/>
+    </linearGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#387bd4" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#387bd4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orange">
+      <stop stop-color="#ff512b" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#ff512b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".9" y2="1">
+      <stop stop-color="#e3edff" stop-opacity=".14"/>
+      <stop offset=".48" stop-color="#c5d7f4" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#e3edff" stop-opacity=".09"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#dbe8ff" stop-opacity=".48"/>
+      <stop offset=".55" stop-color="#a7bdd9" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#ff956d" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ffb17e"/>
+      <stop offset="1" stop-color="#ff512b"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#b4c8e6" stroke-opacity=".065" fill="none"/>
+    </pattern>
+    <clipPath id="glass-clip-0">
+      <rect x="20" y="20" width="960" height="310" rx="24"/>
+    </clipPath>
+    <linearGradient id="glass-sweep-0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".095"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="350" rx="25" fill="url(#bg)"/>
+  <rect width="1000" height="350" rx="25" fill="url(#grid)"/>
+  <ellipse cx="80" cy="157.5" rx="430" ry="315.0" fill="url(#blue)">
+    <animate attributeName="cx" values="80.0;150.0;80.0" dur="10s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="157.5;179.5;157.5" dur="10s" begin="0s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="920" cy="70.0" rx="340" ry="332.5" fill="url(#orange)">
+    <animate attributeName="cx" values="920.0;850.0;920.0" dur="10s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70.0;48.0;70.0" dur="10s" begin="0s" repeatCount="indefinite"/>
+  </ellipse>
+  <rect x="20" y="20" width="960" height="310" rx="24" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+  <g clip-path="url(#glass-clip-0)">
+    <rect x="-180.0" y="-30.0" width="140" height="410.0" fill="url(#glass-sweep-0)" transform="skewX(-14)">
+      <animate attributeName="x" values="-200.0;-200.0;1210.0;1210.0" dur="8.0s" begin="-0.0s" repeatCount="indefinite"/>
+    </rect>
+    <animateTransform attributeName="transform" type="rotate" to="360 820 177" dur="28s" repeatCount="indefinite" from="0 820 177"/>
+  </g>
+  <g fill="none" stroke="url(#edge)" stroke-width="2">
+    <ellipse cx="820" cy="177" rx="66" ry="128" transform="rotate(43 820 177)"/>
+    <ellipse cx="820" cy="177" rx="92" ry="116" transform="rotate(-38 820 177)"/>
+    <ellipse cx="820" cy="177" rx="124" ry="47" transform="rotate(-15 820 177)"/>
+  </g>
+  <circle cx="820" cy="177" r="54" fill="url(#orange)" stroke="url(#edge)" stroke-width="2">
+    <animate attributeName="r" values="54;63;54" dur="4s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="177" r="35" fill="url(#glass)" stroke="url(#edge)"/>
+  <circle cx="0" cy="0" r="6" fill="#ff956d">
+    <animateMotion path="M905 105 A111.4 111.4 0 0 1 735 249 A111.4 111.4 0 0 1 905 105" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="48" y="46" width="196" height="31" rx="15" fill="url(#glass)" stroke="url(#edge)"/>
+  <circle cx="65" cy="61" r="4" fill="#ff7945">
+    <animate attributeName="opacity" values="1;.4;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="78" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e3d9d5" font-weight="600" letter-spacing="1.8">NETSYS / FOUNDER</text>
+  <text x="50" y="116" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#adc1dc" font-weight="500" letter-spacing="3">HELLO, I'M</text>
+  <text x="47" y="186" font-family="Arial, Helvetica, sans-serif" font-size="70" fill="#f4f7fd" font-weight="700" letter-spacing="-2">Alex Inacio.</text>
+  <text x="50" y="228" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="url(#accent)" font-weight="700">Software &amp; Infrastructure Engineering</text>
+  <text x="50" y="266" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#b4c6dd" font-weight="400">Building technology beyond boundaries.</text>
+  <text x="50" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a4b6cc" font-weight="600" letter-spacing="2">DESIGN  /  BUILD  /  SECURE  /  SCALE</text>
+</svg>

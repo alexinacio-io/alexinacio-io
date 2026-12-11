@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Generate public metrics
+      - name: Generate aggregate profile metrics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/metrics.py
@@ -21,8 +21,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/metrics.svg
+          git add assets/metrics.svg assets/static/metrics.svg
           if ! git diff --cached --quiet; then
-            git commit -m 'chore: refresh public profile metrics'
+            git commit -m 'chore: refresh profile analytics'
             git push
           fi
