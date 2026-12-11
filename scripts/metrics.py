@@ -90,7 +90,7 @@ def render(data=None, motion=True):
     else:
         text(500,380,'Awaiting first GitHub Actions update',24,'#f4f7fd',700,'text-anchor="middle"')
         text(500,410,'No sample or estimated activity is published.',17,extra='text-anchor="middle"')
-        text(26,520,'@dev-oneclick / Live data pending',15)
+        text(26,520,'@alexinacio-io / Live data pending',15)
     parts.append('</g></svg>')
     return '\n'.join(parts)
 
