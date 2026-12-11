@@ -15,7 +15,6 @@ concurrency:
 jobs:
   metrics:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout latest main
         uses: actions/checkout@v5
@@ -26,14 +25,20 @@ jobs:
       - name: Generate and publish profile metrics
         shell: bash
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_METRICS_TOKEN: ${{ secrets.PROFILE_METRICS_TOKEN }}
         run: |
+          if [ -z "${PROFILE_METRICS_TOKEN:-}" ]; then
+            echo '::error::Configure the PROFILE_METRICS_TOKEN repository secret.'
+            exit 1
+          fi
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
           for attempt in 1 2 3; do
             echo "Attempt ${attempt}/3"
 
+            # Synchronize the temporary CI checkout with the latest remote main.
             git fetch origin main
             git reset --hard FETCH_HEAD
 

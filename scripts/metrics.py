@@ -4,12 +4,11 @@ import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
-QUERY = '''query($login:String!, $from:DateTime!, $to:DateTime!) {
-  user(login:$login) { createdAt contributionsCollection(from:$from,to:$to) {
+QUERY = '''query($from:DateTime!, $to:DateTime!) {
+  viewer { login createdAt contributionsCollection(from:$from,to:$to) {
     totalCommitContributions
     contributionCalendar { totalContributions weeks { contributionDays { date contributionCount weekday } } }
   } }
@@ -17,6 +16,8 @@ QUERY = '''query($login:String!, $from:DateTime!, $to:DateTime!) {
 COLORS = ['#19283c','#58362f','#96442e','#d25a37','#ff956d']
 
 def fetch(owner, token):
+    if not token.strip():
+        raise RuntimeError('Configure the PROFILE_METRICS_TOKEN repository secret. Existing assets retained.')
     headers = {'Accept':'application/vnd.github+json','User-Agent':'netsys-glass-profile','Authorization':'Bearer '+token}
     def request(path, payload=None):
         data = json.dumps(payload).encode() if payload is not None else None
@@ -25,13 +26,18 @@ def fetch(owner, token):
             return json.load(res)
     now = datetime.now(timezone.utc)
     start = datetime.combine(now.date()-timedelta(days=364),datetime.min.time(),tzinfo=timezone.utc)
-    response = request('/graphql',{'query':QUERY,'variables':{'login':owner,'from':start.isoformat(),'to':now.isoformat()}})
-    if response.get('errors') or not response.get('data',{}).get('user'):
+    response = request('/graphql',{'query':QUERY,'variables':{'from':start.isoformat(),'to':now.isoformat()}})
+    if response.get('errors') or not (response.get('data') or {}).get('viewer'):
         raise RuntimeError('Contribution calendar unavailable; existing assets retained. Check Actions token/API permissions.')
-    user=response['data']['user']
+    user=response['data']['viewer']
+    if user['login'].casefold() != owner.casefold():
+        raise RuntimeError('PROFILE_METRICS_TOKEN must belong to the profile owner. Existing assets retained.')
     collection=user['contributionsCollection']
     cal=collection['contributionCalendar']
-    active=sum(d['contributionCount']>0 for w in cal['weeks'] for d in w['contributionDays'])
+    days=[d for w in cal['weeks'] for d in w['contributionDays']]
+    active=sum(d['contributionCount']>0 for d in days)
+    if cal['totalContributions'] <= 0 or active == 0:
+        raise RuntimeError('Unexpected empty contribution calendar; existing assets retained. Check token scope and account visibility.')
     return {'owner':owner,'calendar':cal,'year':user['createdAt'][:4],
             'active':active,'commits':collection['totalCommitContributions'],
             'updated':now.date().isoformat()}
@@ -95,7 +101,7 @@ def render(data=None, motion=True):
     return '\n'.join(parts)
 
 def main():
-    data=fetch(os.environ['GITHUB_REPOSITORY_OWNER'],os.environ['GITHUB_TOKEN'])
+    data=fetch(os.environ['GITHUB_REPOSITORY_OWNER'],os.environ.get('PROFILE_METRICS_TOKEN', ''))
     for motion, dest in [(True,ROOT/'assets/metrics.svg'),(False,ROOT/'assets/static/metrics.svg')]:
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_text(render(data,motion),encoding='utf-8')
